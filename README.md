@@ -8,7 +8,7 @@
 ## Supervisor
 **Rakesh .K**
 
-## Abstract
+## Abstract,
 
 Watt Wise – Smart Electricity Building is a smart electricity management system designed to monitor and manage electricity consumption in buildings efficiently. The main purpose of this project is to reduce electricity wastage, improve energy efficiency, and promote the effective utilization of electrical energy.
 
