@@ -6,7 +6,7 @@
 2. Nandhini
 
 ## Supervisor
-**Rakesh K.**
+**Rakesh .K**
 
 ## Abstract
 
