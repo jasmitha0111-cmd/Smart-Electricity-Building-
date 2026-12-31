@@ -1,10 +1,14 @@
 # DSA-Project1
-README.md 
-Project Title: Witt-Wise Smart-Electricity-building
-Team Members: 1.Jasmitha
-              2.Nandhini
-Supervisor's Name: Rakesh .K 
-Abstract
+# WATT WISE – SMART ELECTRICITY BUILDING
+
+## Team Members
+1. Jasmitha
+2. Nandhini
+
+## Supervisor
+**Rakesh K.**
+
+## Abstract
 
 Watt Wise – Smart Electricity Building is a smart electricity management system designed to monitor and manage electricity consumption in buildings efficiently. The main purpose of this project is to reduce electricity wastage, improve energy efficiency, and promote the effective utilization of electrical energy.
 
